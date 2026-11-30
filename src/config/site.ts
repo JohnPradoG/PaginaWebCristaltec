@@ -95,7 +95,7 @@ export const siteConfig = {
     /** ID de medición de Google Analytics 4. Ej.: "G-XXXXXXXXXX". */
     googleAnalyticsId: null as string | null,
     /** Código de verificación de Google Search Console (etiqueta HTML, solo el valor de content). */
-    googleSiteVerification: null as string | null,
+    googleSiteVerification: "asieKkiGkwLtex68TA2JfFuW3mP7G5frxv0p72P2DfQ" as string | null,
     /** Código de verificación de Bing Webmaster Tools (etiqueta msvalidate.01, solo el valor de content). */
     bingSiteVerification: null as string | null,
   },
